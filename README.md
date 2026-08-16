@@ -18,4 +18,4 @@ Planos de Segurança das PCHS da Hidrotermica-RS
 
 Contato:
 Linkedin:/in/nidsondiniz
-email:nidsonadiniz@gmail.com
+email:nds_diniz@yahoo.com.br
